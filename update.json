@@ -12,6 +12,8 @@
       "Outline independen per elemen (Nama/No. Punggung, Dada, Celana, Lengan) lengkap dengan Dual Outline 2 lapis dan tombol Samakan ke semua tab.",
       "Preset Vendor / Pola untuk menyimpan, memuat, dan menghapus konfigurasi ukuran, posisi, outline, serta opsi font dan warna.",
       "Dukungan variasi kerah (KERAH-O, KERAH-VARIASI, KERAH-V-VARIASI, KERAH-HOODIE) pada Auto-Rename dan duplikasi otomatis di Numerator.",
+      "Auto PowerClip kini mendukung opsi Rata Bawah Pola (selain Rata Atas dan Rata Tengah).",
+      "Peringatan langkah sinkron dan lapisan pengaman anti-force-close saat urutan proses atau seleksi CorelDRAW belum sesuai.",
       "Perbaikan jarak tidak aman pola lengan panjang dengan pemulihan geser klaster otomatis sebelum validasi nesting.",
       "Optimasi performa saat berpindah tab dokumen CorelDRAW (scan 1x, lazy refresh per tab, dan debounce 250 ms)."
     ]
