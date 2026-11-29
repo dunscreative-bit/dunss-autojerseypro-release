@@ -5,16 +5,15 @@
     "whatsappUrl": "https://wa.me/6282331419847"
   },
   "stable": {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "releaseUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest",
     "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup.exe",
     "notes": [
-      "Rotasi bebas pola non-badan kini menjadi opsi terpisah; pola badan tetap mengikuti orientasi utama.",
-      "Output Numerator menyesuaikan ketersediaan pola pada halaman aktif.",
-      "Warna nomor punggung, dada, celana, dan lengan dapat diatur secara independen.",
-      "Nomor lengan mendukung target kiri, kanan, atau kedua lengan dengan posisi dan offset yang dapat diatur.",
-      "Posisi nama dada dan nomor dada kini diatur secara global di Pengaturan Huruf dan Tampilan.",
-      "Nomor dada kosong mengikuti nomor punggung; nama dada kosong mengikuti nama punggung."
+      "Outline independen per elemen (Nama/No. Punggung, Dada, Celana, Lengan) lengkap dengan Dual Outline 2 lapis dan tombol Samakan ke semua tab.",
+      "Preset Vendor / Pola untuk menyimpan, memuat, dan menghapus konfigurasi ukuran, posisi, outline, serta opsi font dan warna.",
+      "Dukungan variasi kerah (KERAH-O, KERAH-VARIASI, KERAH-V-VARIASI, KERAH-HOODIE) pada Auto-Rename dan duplikasi otomatis di Numerator.",
+      "Perbaikan jarak tidak aman pola lengan panjang dengan pemulihan geser klaster otomatis sebelum validasi nesting.",
+      "Optimasi performa saat berpindah tab dokumen CorelDRAW (scan 1x, lazy refresh per tab, dan debounce 250 ms)."
     ]
   }
 }
