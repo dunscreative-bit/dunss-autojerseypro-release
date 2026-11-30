@@ -5,17 +5,16 @@
     "whatsappUrl": "https://wa.me/6282331419847"
   },
   "stable": {
-    "version": "1.3.1",
+    "version": "1.4.0",
     "releaseUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest",
     "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup.exe",
     "notes": [
-      "Outline independen per elemen (Nama/No. Punggung, Dada, Celana, Lengan) lengkap dengan Dual Outline 2 lapis dan tombol Samakan ke semua tab.",
-      "Preset Vendor / Pola untuk menyimpan, memuat, dan menghapus konfigurasi ukuran, posisi, outline, serta opsi font dan warna.",
-      "Dukungan variasi kerah (KERAH-O, KERAH-VARIASI, KERAH-V-VARIASI, KERAH-HOODIE) pada Auto-Rename dan duplikasi otomatis di Numerator.",
-      "Auto PowerClip kini mendukung opsi Rata Bawah Pola (selain Rata Atas dan Rata Tengah).",
-      "Peringatan langkah sinkron dan lapisan pengaman anti-force-close saat urutan proses atau seleksi CorelDRAW belum sesuai.",
-      "Perbaikan jarak tidak aman pola lengan panjang dengan pemulihan geser klaster otomatis sebelum validasi nesting.",
-      "Optimasi performa saat berpindah tab dokumen CorelDRAW (scan 1x, lazy refresh per tab, dan debounce 250 ms)."
+      "Tab baru Reprint (Order Per-Part) untuk menggandakan set utuh atau bagian tertentu lintas halaman desain ke satu halaman output siap Nesting.",
+      "Impor Excel (.xlsx/.xlsm) kini berjalan langsung tanpa Microsoft Excel dan tanpa proses EXCEL.EXE nyangkut, dengan kolom Nomor terpadu untuk punggung, dada, celana, dan lengan.",
+      "Nesting Mode Kategori kini mengisi celah kosong di tengah/samping panel sebelumnya, dilengkapi progress melayang saat Pratinjau dan pergerakan per item NFP.",
+      "Optimasi Wireframe Optimize (prioritas pertemuan garis lurus/vertikal) serta tinggi bingkai panel terakhir mengikuti tinggi pola di dalamnya.",
+      "Perbaikan redaman grading vertikal penempatan nama/nomor dada kiri & kanan pada ukuran S/M, serta pemadatan jarak gap pola celana.",
+      "Peningkatan stabilitas Preflight (PowerClip & Group), proteksi anti-rollback lisensi, tombol Salin info diagnostik, dan penyempurnaan installer CorelDRAW."
     ]
   }
 }
