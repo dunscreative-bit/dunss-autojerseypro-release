@@ -5,16 +5,14 @@
     "whatsappUrl": "https://wa.me/6282331419847"
   },
   "stable": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "releaseUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest",
-    "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup.exe",
+    "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup_1.4.1.exe",
     "notes": [
-      "Tab baru Reprint (Order Per-Part) untuk menggandakan set utuh atau bagian tertentu lintas halaman desain ke satu halaman output siap Nesting.",
-      "Impor Excel (.xlsx/.xlsm) kini berjalan langsung tanpa Microsoft Excel dan tanpa proses EXCEL.EXE nyangkut, dengan kolom Nomor terpadu untuk punggung, dada, celana, dan lengan.",
-      "Nesting Mode Kategori kini mengisi celah kosong di tengah/samping panel sebelumnya, dilengkapi progress melayang saat Pratinjau dan pergerakan per item NFP.",
-      "Optimasi Wireframe Optimize (prioritas pertemuan garis lurus/vertikal) serta tinggi bingkai panel terakhir mengikuti tinggi pola di dalamnya.",
-      "Perbaikan redaman grading vertikal penempatan nama/nomor dada kiri & kanan pada ukuran S/M, serta pemadatan jarak gap pola celana.",
-      "Peningkatan stabilitas Preflight (PowerClip & Group), proteksi anti-rollback lisensi, tombol Salin info diagnostik, dan penyempurnaan installer CorelDRAW."
+      "Percepatan signifikan Nesting Mode Kategori untuk dokumen besar (~300 pola / 50+ pieces per jersey) dengan caching kontur dan persiapan paralel.",
+      "Perbaikan rotasi bebas pola selain badan (termasuk variasi kerah wangki) serta pencegahan overlap pada mode rotasi bebas maupun searah.",
+      "Kepadatan nesting lebih rapat: pengisian celah kontur celana melengkung, pemecahan rantai lengan di batas pasangan, geser rapat NFP lintas-batch, dan flip 180 derajat klaster tunggal.",
+      "Perbaikan auto-refresh checkbox Mode Kategori saat seleksi objek, aksen oranye pada opsi rotasi bebas, dan pindah halaman otomatis di mode Reprint."
     ]
   }
 }
