@@ -5,14 +5,16 @@
     "whatsappUrl": "https://wa.me/6282331419847"
   },
   "stable": {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "releaseUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest",
-    "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup_1.4.1.exe",
+    "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup_1.4.2.exe",
     "notes": [
-      "Percepatan signifikan Nesting Mode Kategori untuk dokumen besar (~300 pola / 50+ pieces per jersey) dengan caching kontur dan persiapan paralel.",
-      "Perbaikan rotasi bebas pola selain badan (termasuk variasi kerah wangki) serta pencegahan overlap pada mode rotasi bebas maupun searah.",
-      "Kepadatan nesting lebih rapat: pengisian celah kontur celana melengkung, pemecahan rantai lengan di batas pasangan, geser rapat NFP lintas-batch, dan flip 180 derajat klaster tunggal.",
-      "Perbaikan auto-refresh checkbox Mode Kategori saat seleksi objek, aksen oranye pada opsi rotasi bebas, dan pindah halaman otomatis di mode Reprint."
+      "Penyusunan pola di Mode Kategori kini jauh lebih cepat untuk order besar dengan ratusan pola sekaligus.",
+      "Hasil susunan lengan, celana, kerah, dan pola kecil lebih rapat dan hemat bahan serta aman dari tumpang tindih.",
+      "Menambahkan tombol Batal pada jendela proses agar proses bisa dihentikan aman kapan saja tanpa mengacaukan desain.",
+      "Memilih halaman di tab Reprint kini otomatis berpindah ke halaman terkait di CorelDRAW.",
+      "Tampilan panel Informasi Update lebih jelas dengan penanda warna saat ada pembaruan dan tombol Unduh Installer langsung.",
+      "Nama kustom paket Enterprise kini tampil konsisten beserta nomor versi pada judul tool dan Docker, ditambah perbaikan checkbox Mode Kategori."
     ]
   }
 }
