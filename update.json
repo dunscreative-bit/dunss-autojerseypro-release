@@ -5,16 +5,18 @@
     "whatsappUrl": "https://wa.me/6282331419847"
   },
   "stable": {
-    "version": "1.4.2",
+    "version": "1.4.3",
     "releaseUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest",
-    "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup_1.4.2.exe",
+    "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup_1.4.3.exe",
+    "sha256": "c39357d096c0c4731f481d5c43d5b2b0c604967c3770332aa59fc68eb48b2d4f",
     "notes": [
-      "Penyusunan pola di Mode Kategori kini jauh lebih cepat untuk order besar dengan ratusan pola sekaligus.",
-      "Hasil susunan lengan, celana, kerah, dan pola kecil lebih rapat dan hemat bahan serta aman dari tumpang tindih.",
-      "Menambahkan tombol Batal pada jendela proses agar proses bisa dihentikan aman kapan saja tanpa mengacaukan desain.",
-      "Memilih halaman di tab Reprint kini otomatis berpindah ke halaman terkait di CorelDRAW.",
-      "Tampilan panel Informasi Update lebih jelas dengan penanda warna saat ada pembaruan dan tombol Unduh Installer langsung.",
-      "Nama kustom paket Enterprise kini tampil konsisten beserta nomor versi pada judul tool dan Docker, ditambah perbaikan checkbox Mode Kategori."
+      "Menambahkan Auto Contour (Keluar untuk bleeding/laser cut & Ke Dalam untuk garis jahit) dengan sudut membulat (Rounded), 3 gaya (Garis Saja, Fill + Garis, Fill Saja), dan seluruh output otomatis menjadi kurva murni.",
+      "Pada kontur keluar, desain tetap masuk ke pola cetak asli dan kontur polos di belakangnya otomatis ikut di Numerator maupun Auto Nesting agar aman dari tabrakan potong.",
+      "Penyusunan lengan Raglan kini memakai rantai 2-tingkat lebih rapat pada rotasi 0/180 maupun 90/270, pengisian celah V pola badan, serta sinkronisasi otomatis arah rantai Lengan & Celana di Mode Kategori.",
+      "Menambahkan dropdown Paket Semua di Numerator (termasuk pilihan Badan Depan saja & Badan Belakang saja), tombol Bold/Italic font, Ambil dari Teks, deteksi font CorelDRAW lengkap, serta opsi Nama Punggung di Bawah Nomor dan Nama Dada tersendiri.",
+      "Peningkatan performa agar klik dan geser objek dengan banyak node di CorelDRAW tetap ringan tanpa lag.",
+      "Pemeriksaan update, verifikasi keaslian file installer otomatis, dan fitur Lepas Lisensi (Pindah PC) kini lebih andal dan praktis."
     ]
-  }
+  },
+  "revokedDevices": []
 }
