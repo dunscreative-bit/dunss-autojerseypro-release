@@ -8,12 +8,12 @@
     "version": "1.4.3",
     "releaseUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest",
     "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup_1.4.3.exe",
-    "sha256": "c39357d096c0c4731f481d5c43d5b2b0c604967c3770332aa59fc68eb48b2d4f",
+    "sha256": "0116c27546b7e99906a437901897c2ca12ec690c6831a41f7820a203bae95421",
     "notes": [
       "Menambahkan Auto Contour (Keluar untuk bleeding/laser cut & Ke Dalam untuk garis jahit) dengan sudut membulat (Rounded), 3 gaya (Garis Saja, Fill + Garis, Fill Saja), dan seluruh output otomatis menjadi kurva murni.",
       "Pada kontur keluar, desain tetap masuk ke pola cetak asli dan kontur polos di belakangnya otomatis ikut di Numerator maupun Auto Nesting agar aman dari tabrakan potong.",
       "Penyusunan lengan Raglan kini memakai rantai 2-tingkat lebih rapat pada rotasi 0/180 maupun 90/270, pengisian celah V pola badan, serta sinkronisasi otomatis arah rantai Lengan & Celana di Mode Kategori.",
-      "Menambahkan dropdown Paket Semua di Numerator (termasuk pilihan Badan Depan saja & Badan Belakang saja), tombol Bold/Italic font, Ambil dari Teks, deteksi font CorelDRAW lengkap, serta opsi Nama Punggung di Bawah Nomor dan Nama Dada tersendiri.",
+      "Menambahkan dropdown Paket Semua di Numerator (Badan Depan, Badan Belakang, Atasan, Setelan, Celana), input & pengaturan penuh Nama Celana, pilihan font & warna terpisah untuk Nama Punggung, Nama Dada, dan Nama Celana, tombol Bold/Italic font, Ambil dari Teks, deteksi font CorelDRAW lengkap, serta Nama Punggung di Bawah Nomor.",
       "Peningkatan performa agar klik dan geser objek dengan banyak node di CorelDRAW tetap ringan tanpa lag.",
       "Pemeriksaan update, verifikasi keaslian file installer otomatis, dan fitur Lepas Lisensi (Pindah PC) kini lebih andal dan praktis."
     ]
