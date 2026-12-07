@@ -8,12 +8,12 @@
     "version": "1.4.3",
     "releaseUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest",
     "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup_1.4.3.exe",
-    "sha256": "e5c32d3e032a1b0d3a1af9dd57b2fb44fba067ea82352434cc9050d9023b38c7",
+    "sha256": "a5565a5697fb802656a4d64331baff1cda6c37a11d115750e2f713edc8402d0e",
     "notes": [
       "Auto Contour (Keluar & Ke Dalam) dengan sudut membulat (Rounded), 3 gaya tampilan, dan output kurva murni.",
       "Kontur keluar otomatis ikut terbawa di Numerator dan Auto Nesting agar aman saat potong.",
       "Lengan Raglan lebih rapat di rotasi 0/180 maupun 90/270, plus sinkronisasi rotasi Lengan & Celana di Mode Kategori.",
-      "Numerator lebih lengkap & lebih responsif: Paket Semua, input & setting Nama Celana, font/warna terpisah (Punggung, Dada, Celana), Bold/Italic, serta progres proses lebih stabil.",
+      "Numerator lebih lengkap & lebih cepat: Paket Semua, input & setting Nama Celana, font/warna terpisah (Punggung, Dada, Celana), Bold/Italic, serta progres proses lebih stabil.",
       "Seleksi dan geser objek dengan banyak node di CorelDRAW kini jauh lebih ringan.",
       "Tab Lisensi lebih rapi (panel aktivasi bisa dibuka/tutup saat aktif, catatan update lebih lega) serta fitur Lepas Lisensi (Pindah PC)."
     ]
