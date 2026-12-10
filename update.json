@@ -5,17 +5,16 @@
     "whatsappUrl": "https://wa.me/6282331419847"
   },
   "stable": {
-    "version": "1.4.3",
+    "version": "1.5.0",
     "releaseUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest",
-    "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup_1.4.3.exe",
-    "sha256": "a5565a5697fb802656a4d64331baff1cda6c37a11d115750e2f713edc8402d0e",
+    "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup_1.5.0.exe",
+    "sha256": "36bc3054308472e29e5e3c29b6738ad802121f1ad411089c6f7870428c904e45",
     "notes": [
-      "Auto Contour (Keluar & Ke Dalam) dengan sudut membulat (Rounded), 3 gaya tampilan, dan output kurva murni.",
-      "Kontur keluar otomatis ikut terbawa di Numerator dan Auto Nesting agar aman saat potong.",
-      "Lengan Raglan lebih rapat di rotasi 0/180 maupun 90/270, plus sinkronisasi rotasi Lengan & Celana di Mode Kategori.",
-      "Numerator lebih lengkap & lebih cepat: Paket Semua, input & setting Nama Celana, font/warna terpisah (Punggung, Dada, Celana), Bold/Italic, serta progres proses lebih stabil.",
-      "Seleksi dan geser objek dengan banyak node di CorelDRAW kini jauh lebih ringan.",
-      "Tab Lisensi lebih rapi (panel aktivasi bisa dibuka/tutup saat aktif, catatan update lebih lega) serta fitur Lepas Lisensi (Pindah PC)."
+      "Dukungan Multi-Varian Pola dalam 1 proyek (REGULER, GOAL KEEPER, CEWEK, ANAK, OVERSIZE, maupun varian custom) terhubung penuh dari Rename, PowerClip, Numerator, template Excel (.xlsm ukuran XXS-10XL), hingga Nesting, lengkap dengan penyesuaian proporsi posisi otomatis untuk pola ukuran kecil seperti anak.",
+      "Auto PowerClip kini dapat langsung menargetkan pola ter-rename pada halaman aktif dengan pilihan bagian pola, dilengkapi tombol Kosongkan PowerClip yang tetap menjaga Label Ukuran/Apparel agar tidak ikut terhapus, serta kontur Fill + Garis yang rapi berada di luar pola.",
+      "Peningkatan besar di Nesting: susunan Lengan Pendek Rapat (Zig-zag) model sarang lebah lebih hemat kain, pilihan batch ketat 3 / 6 / 12 Set untuk proyek multi-tim, pengisian otomatis sisa ruang bawah blok varian dari potongan kecil bagian akhir reguler, serta pratinjau wireframe tinggi penuh dengan slider geser bawah.",
+      "Fitur Label Ukuran & Logo Apparel (mendukung vektor, bitmap, maupun grup) dengan skala proporsional per ukuran pola, serta substitusi huruf otomatis per karakter jika font utama tidak memiliki karakter tertentu.",
+      "Peningkatan konsistensi hasil kontur dan outline (termasuk teks melengkung & double outline) serta kompatibilitas menyeluruh dari CorelDRAW X7 hingga versi terbaru."
     ]
   },
   "revokedDevices": []
