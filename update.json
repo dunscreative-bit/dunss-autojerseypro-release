@@ -8,8 +8,9 @@
     "version": "1.5.0",
     "releaseUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest",
     "downloadUrl": "https://github.com/dunscreative-bit/dunss-autojerseypro-release/releases/latest/download/DunssAutoJerseyProSetup_1.5.0.exe",
-    "sha256": "36bc3054308472e29e5e3c29b6738ad802121f1ad411089c6f7870428c904e45",
+    "sha256": "565c7af324feff515bc8c1b02e1cad450cbae0feae638b36dd8f2ffb5dea89ea",
     "notes": [
+      "★ [RILIS RESMI v1.5.0] SELURUH FITUR SUDAH AKTIF & SIAP DIGUNAKAN!",
       "Dukungan Multi-Varian Pola dalam 1 proyek (REGULER, GOAL KEEPER, CEWEK, ANAK, OVERSIZE, maupun varian custom) terhubung penuh dari Rename, PowerClip, Numerator, template Excel (.xlsm ukuran XXS-10XL), hingga Nesting, lengkap dengan penyesuaian proporsi posisi otomatis untuk pola ukuran kecil seperti anak.",
       "Auto PowerClip kini dapat langsung menargetkan pola ter-rename pada halaman aktif dengan pilihan bagian pola, dilengkapi tombol Kosongkan PowerClip yang tetap menjaga Label Ukuran/Apparel agar tidak ikut terhapus, serta kontur Fill + Garis yang rapi berada di luar pola.",
       "Peningkatan besar di Nesting: susunan Lengan Pendek Rapat (Zig-zag) model sarang lebah lebih hemat kain, pilihan batch ketat 3 / 6 / 12 Set untuk proyek multi-tim, pengisian otomatis sisa ruang bawah blok varian dari potongan kecil bagian akhir reguler, serta pratinjau wireframe tinggi penuh dengan slider geser bawah.",
